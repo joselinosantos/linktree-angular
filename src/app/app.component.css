@@ -1,0 +1,9 @@
+.container {
+  min-width: 500px;
+  margin-top: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: center;
+  color: #fff;
+}

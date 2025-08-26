@@ -1,0 +1,14 @@
+header {
+  padding-bottom: 12px;
+}
+
+.border {
+  width: 50%;
+  height: 16px;
+  margin: auto;
+  border-bottom: 1px solid #fff;
+}
+
+header h2 {
+  font-size: 1.2em;
+}

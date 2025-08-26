@@ -1,0 +1,10 @@
+<section class="formulario">
+    <h2>Preencha os campos do novo link</h2>
+    <input required placeholder="Nome" #nome maxlength="100" minlength="3"/>
+    <input required placeholder="Url" #url maxlength="150" minlength="5"/>
+
+    <!-- <app-input placeholder="Nome"></app-input>
+    <app-input placeholder="Url"></app-input> -->
+
+    <app-button (click)="cadastrarLink(nome.value, url.value)"></app-button>
+</section>

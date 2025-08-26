@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url("https://www.dropbox.com/s/6qow8prp2871ha0/ruido.png?raw=1"),
+    url("https://www.dropbox.com/s/4zws3tcl7sf4etw/capa.png?raw=1"),
+    linear-gradient(50deg, #ff4169, #7c26f8);
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  font-family: Roboto, "Nunito", sans-serif;
+}
